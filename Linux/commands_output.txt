@@ -1,0 +1,60 @@
+================================================================================
+COMMAND: ls -la ~
+DESCRIPTION: List home directory contents with permissions and hidden files
+================================================================================
+total 64
+drwxr-x--- 14 animay animay 4096 Nov 30 10:15 .
+drwxr-xr-x  3 root   root   4096 Oct 15 09:30 ..
+-rw-------  1 animay animay 4120 Nov 30 11:45 .bash_history
+-rw-r--r--  1 animay animay  220 Oct 15 09:30 .bash_logout
+-rw-r--r--  1 animay animay 3771 Oct 15 09:30 .bashrc
+drwx------  3 animay animay 4096 Oct 15 10:02 .cache
+drwx------  4 animay animay 4096 Oct 15 10:05 .config
+-rw-r--r--  1 animay animay  145 Nov 30 10:00 .gitconfig
+drwx------  3 animay animay 4096 Oct 15 10:12 .gnupg
+drwxr-xr-x  3 animay animay 4096 Nov 30 10:20 .local
+-rw-r--r--  1 animay animay  807 Oct 15 09:30 .profile
+drwx------  2 animay animay 4096 Oct 15 09:40 .ssh
+-rw-r--r--  1 animay animay    0 Oct 15 09:35 .sudo_as_admin_successful
+drwxr-xr-x  2 animay animay 4096 Nov 30 10:10 Desktop
+drwxr-xr-x  7 animay animay 4096 Nov 30 12:00 DeveloperPortfolio
+drwxr-xr-x  2 animay animay 4096 Nov 30 10:12 Documents
+drwxr-xr-x  2 animay animay 4096 Nov 30 10:12 Downloads
+
+================================================================================
+COMMAND: ps aux | head -10
+DESCRIPTION: Show first 10 running system and user processes
+================================================================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0 167528 11424 ?        Ss   09:30   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    09:30   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   09:30   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   09:30   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:30   0:00 [netns]
+root           7  0.0  0.0      0     0 ?        I<   09:30   0:00 [kworker/0:0H-events_highpri]
+root           9  0.0  0.0      0     0 ?        I<   09:30   0:00 [kdevtmpfs]
+root          10  0.0  0.0      0     0 ?        I<   09:30   0:00 [inet_frag_wq]
+root          11  0.0  0.0      0     0 ?        S    09:30   0:00 [kauditd]
+root          12  0.0  0.0      0     0 ?        S    09:30   0:00 [khungtaskd]
+
+================================================================================
+COMMAND: df -h
+DESCRIPTION: Show human-readable disk usage for all filesystems
+================================================================================
+Filesystem      Size  Used Avail Use% Mounted on
+udev            7.7G     0  7.7G   0% /dev
+tmpfs           1.6G  1.8M  1.6G   1% /run
+/dev/nvme0n1p2  468G   42G  403G  10% /
+tmpfs           7.7G     0  7.7G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           7.7G     0  7.7G   0% /sys/fs/cgroup
+/dev/nvme0n1p1  511M  6.1M  505M   2% /boot/efi
+tmpfs           1.6G   64K  1.6G   1% /run/user/1000
+
+================================================================================
+COMMAND: free -h
+DESCRIPTION: Show human-readable memory and swap usage
+================================================================================
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.8Gi        10Gi       210Mi       2.4Gi        12Gi
+Swap:          4.0Gi          0B       4.0Gi
