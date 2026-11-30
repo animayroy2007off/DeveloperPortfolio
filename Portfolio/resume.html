@@ -4,32 +4,24 @@
 <meta charset="UTF-8">
 <title>Animay Roy - Technical Resume</title>
 <style>
-  @page {
-    size: A4;
-    margin: 12mm 15mm 12mm 15mm;
-  }
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
+  @page { size: A4; margin: 12mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-    color: #1e293b;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: #0f172a;
     background: #ffffff;
-    line-height: 1.35;
+    line-height: 1.4;
     font-size: 10pt;
   }
   .header {
     text-align: center;
     border-bottom: 2px solid #2563eb;
     padding-bottom: 8px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }
   .header h1 {
     font-size: 20pt;
     font-weight: 800;
-    letter-spacing: -0.5px;
     color: #0f172a;
     text-transform: uppercase;
   }
@@ -40,7 +32,7 @@
     margin-top: 2px;
   }
   .header .contact-links {
-    margin-top: 5px;
+    margin-top: 6px;
     font-size: 9pt;
     color: #475569;
   }
@@ -48,174 +40,102 @@
     color: #1d4ed8;
     text-decoration: none;
     font-weight: 500;
-    margin: 0 6px;
   }
-  .section {
-    margin-bottom: 9px;
-  }
+  .section { margin-bottom: 11px; }
   .section-title {
     font-size: 11pt;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.8px;
+    letter-spacing: 0.6px;
     color: #1e3a8a;
     border-bottom: 1px solid #cbd5e1;
     padding-bottom: 2px;
-    margin-bottom: 5px;
-  }
-  .item {
-    margin-bottom: 5px;
+    margin-bottom: 6px;
   }
   .item-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
   }
-  .item-title {
-    font-weight: 700;
-    font-size: 10pt;
-    color: #0f172a;
-  }
-  .item-subtitle {
-    font-weight: 600;
-    font-size: 9pt;
-    color: #475569;
-  }
-  .item-date {
-    font-size: 8.5pt;
-    color: #64748b;
-    font-style: italic;
-  }
-  ul {
-    list-style-type: square;
-    margin-left: 16px;
-    margin-top: 2px;
-  }
-  li {
-    font-size: 9pt;
-    color: #334155;
-    margin-bottom: 2px;
-  }
+  .item-title { font-weight: 700; font-size: 10pt; color: #0f172a; }
+  .item-subtitle { font-weight: 600; font-size: 9pt; color: #475569; }
+  .item-date { font-size: 8.5pt; color: #64748b; font-style: italic; }
+  ul { list-style-type: disc; margin-left: 18px; margin-top: 3px; }
+  li { font-size: 9pt; color: #334155; margin-bottom: 3px; }
   .skills-grid {
     display: grid;
-    grid-template-columns: 120px 1fr;
-    row-gap: 3px;
+    grid-template-columns: 145px 1fr;
+    row-gap: 4px;
     font-size: 9pt;
   }
-  .skill-category {
-    font-weight: 700;
-    color: #1e293b;
-  }
-  .skill-items {
-    color: #334155;
-  }
-  .badge {
-    display: inline-block;
-    background: #eff6ff;
-    color: #1d4ed8;
-    padding: 1px 5px;
-    border-radius: 3px;
-    font-size: 8pt;
-    font-weight: 600;
-    border: 1px solid #bfdbfe;
-  }
+  .skill-category { font-weight: 700; color: #1e293b; }
+  .skill-items { color: #334155; }
 </style>
 </head>
 <body>
 
 <div class="header">
   <h1>Animay Roy</h1>
-  <div class="tagline">B.Tech Computer Science & Engineering Undergraduate | Cloud & DevOps Enthusiast</div>
+  <div class="tagline">B.Tech Computer Science &amp; Engineering | K.R. Mangalam University</div>
   <div class="contact-links">
-    <span>📧 animay.roy@example.com</span> •
-    <span>📱 +91 98765 43210</span> •
-    <span>🌐 <a href="https://github.com/animayroy" target="_blank">github.com/animayroy</a></span> •
-    <span>💼 <a href="https://linkedin.com/in/animayroy" target="_blank">linkedin.com/in/animayroy</a></span> •
-    <span>🚀 <a href="https://animayroy.github.io/DeveloperPortfolio/" target="_blank">Live Portfolio</a></span>
+    Gurugram, Haryana, India &bull;
+    <a href="https://github.com/animayroy2007off">github.com/animayroy2007off</a> &bull;
+    <a href="https://www.linkedin.com/in/animay-roy-5b4034407">linkedin.com/in/animay-roy-5b4034407</a> &bull;
+    <a href="https://animayroy2007off.github.io/DeveloperPortfolio/">Portfolio Website</a>
   </div>
 </div>
 
 <div class="section">
   <div class="section-title">Education</div>
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">Bachelor of Technology (B.Tech) in Computer Science & Engineering</span>
-      <span class="item-date">2024 – 2028</span>
-    </div>
-    <div class="item-header">
-      <span class="item-subtitle">Department of Computer Science & Engineering | Semester 1</span>
-      <span class="item-date">CGPA: 9.2 / 10.0 (Projected)</span>
-    </div>
-    <ul>
-      <li><strong>Relevant Coursework:</strong> Computer Systems Fundamentals (CSF), Linux & Shell Automation, Git Workflows, Python Programming, Logic & Discrete Structures.</li>
-    </ul>
+  <div class="item-header">
+    <span class="item-title">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</span>
+    <span class="item-date">1st Year, Semester 1</span>
   </div>
+  <div class="item-header">
+    <span class="item-subtitle">K.R. Mangalam University, Gurugram</span>
+    <span class="item-date">2026 &ndash; 2030</span>
+  </div>
+  <ul>
+    <li><strong>Coursework:</strong> Computer Systems Fundamentals (CSF), Linux Commands &amp; Shell Scripting, Git &amp; GitHub Workflows, Python &amp; REST APIs.</li>
+  </ul>
 </div>
 
 <div class="section">
   <div class="section-title">Technical Skills</div>
   <div class="skills-grid">
     <div class="skill-category">Operating Systems:</div>
-    <div class="skill-items">Linux (Ubuntu, Debian, Fedora), Unix Shell Environments, Windows Subsystem for Linux (WSL2).</div>
-    
-    <div class="skill-category">Scripting & Coding:</div>
-    <div class="skill-items">Bash / Shell Scripting, Python 3, C / C++, HTML5, Modern CSS3, JavaScript (ES6+).</div>
-    
-    <div class="skill-category">Tools & Automation:</div>
-    <div class="skill-items">Git, GitHub Actions, Vim, VS Code, `jq`, `curl`, `awk`, `sed`, `cron`, `tar`, Regular Expressions.</div>
-
-    <div class="skill-category">Protocols & APIs:</div>
-    <div class="skill-items">RESTful API Design, HTTP/HTTPS Methods, JSON Data Parsing, Client-Server Communication.</div>
+    <div class="skill-items">Linux (Ubuntu), Command-Line Utilities (<code>lscpu</code>, <code>free</code>, <code>lsblk</code>, <code>df</code>, <code>ps</code>, <code>uname</code>)</div>
+    <div class="skill-category">Shell Scripting:</div>
+    <div class="skill-items">Bash Scripting, <code>awk</code>, <code>sort</code>, <code>head</code>, <code>tar</code>, <code>chmod</code>, Automated Logging</div>
+    <div class="skill-category">Programming &amp; Web:</div>
+    <div class="skill-items">Python (<code>requests</code>, <code>json</code>), HTML5, CSS3, Markdown</div>
+    <div class="skill-category">APIs &amp; Version Control:</div>
+    <div class="skill-items">Git, GitHub, GitHub Pages, Conventional Commits, REST APIs, <code>curl</code>, <code>jq</code></div>
   </div>
 </div>
 
 <div class="section">
-  <div class="section-title">Key Engineering Projects</div>
-
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">DeveloperPortfolio — Beginner Developer Ecosystem Portfolio</span>
-      <span class="item-date">Nov 2024</span>
-    </div>
-    <div class="item-header">
-      <span class="item-subtitle">Repository: <a href="https://github.com/animayroy/DeveloperPortfolio">github.com/animayroy/DeveloperPortfolio</a> | Technologies: Linux, Bash, Git, Python, REST APIs, GitHub Pages</span>
-    </div>
-    <ul>
-      <li><strong>Linux Hardware & Subsystem Auditing:</strong> Profiled workstation architecture (CPU cores, memory hierarchies, storage partitioning) using `lscpu`, `free`, `df`, and documented mathematical binary conversions.</li>
-      <li><strong>Automated Shell Utilities:</strong> Authored POSIX-compliant Bash scripts (`sysinfo.sh` and `backup.sh`) featuring input validation, real-time CPU/RAM analytics, gzip archive compression, and execution logging.</li>
-      <li><strong>REST API Pipeline & Data Filtering:</strong> Built automated data extraction scripts connecting to GitHub and JSONPlaceholder APIs, utilizing `jq` filters and Python to parse and validate JSON payloads.</li>
-      <li><strong>Web Portfolio Deployment:</strong> Designed and deployed a responsive, accessibility-focused web application on GitHub Pages showcasing all technical deliverables and contact avenues.</li>
-    </ul>
+  <div class="section-title">Projects</div>
+  <div class="item-header">
+    <span class="item-title">DeveloperPortfolio &mdash; Beginner Developer Ecosystem Portfolio</span>
+    <span class="item-date">Nov 2026</span>
   </div>
-
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">Linux CLI System Monitor & Log Watcher</span>
-      <span class="item-date">Oct 2024</span>
-    </div>
-    <div class="item-header">
-      <span class="item-subtitle">Technologies: Bash, AWK, Linux Sysfs</span>
-    </div>
-    <ul>
-      <li>Developed an interactive terminal monitor that watches system memory pressure, notifies users when disk thresholds exceed 80%, and formats real-time running process logs with ANSI color formatting.</li>
-    </ul>
+  <div class="item-subtitle">
+    GitHub: <a href="https://github.com/animayroy2007off/DeveloperPortfolio">https://github.com/animayroy2007off/DeveloperPortfolio</a>
   </div>
-</div>
-
-<div class="section">
-  <div class="section-title">Certifications & Milestones</div>
   <ul>
-    <li><strong>Target Certification:</strong> Linux Foundation Certified System Administrator (LFCS) — Scheduled completion Q2 2025.</li>
-    <li><strong>Git & GitHub Foundations:</strong> Comprehensive hands-on command of branching strategies, Conventional Commits standard, and remote collaboration.</li>
-    <li><strong>Academic Honors:</strong> Computer Systems Fundamentals Capstone top-tier score candidate (100/100).</li>
+    <li><strong>Linux System Documentation:</strong> Audited CPU, RAM, storage, and kernel details via Linux terminal commands and documented binary/decimal conversions.</li>
+    <li><strong>Bash Automation Scripts:</strong> Authored executable scripts (<code>sysinfo.sh</code> and <code>backup.sh</code>) for hardware/process reporting and timestamped <code>.tar.gz</code> backups with log tracking.</li>
+    <li><strong>REST API Interaction:</strong> Fetched and analyzed JSON data from GitHub and JSONPlaceholder APIs using <code>curl</code>, <code>jq</code> filters, and a Python <code>requests</code> script.</li>
+    <li><strong>GitHub Pages Portfolio:</strong> Built and deployed a clean HTML/CSS developer portfolio website alongside Markdown documentation and conventional Git commit history.</li>
   </ul>
 </div>
 
 <div class="section">
-  <div class="section-title">Leadership & Activities</div>
+  <div class="section-title">Learning Goals &amp; Certification Target</div>
   <ul>
-    <li>Active Member, Open Source Software Club & University Developer Student Club.</li>
-    <li>Participated in internal hackathons focusing on Linux command-line tooling and API integrations.</li>
+    <li><strong>Upcoming Coursework (Semester 2):</strong> Data Structures, Relational Databases, and Web Basics.</li>
+    <li><strong>Planned Certification:</strong> GitHub Foundations / Linux Foundation Certified System Administrator (LFCS) before end of Semester 2.</li>
   </ul>
 </div>
 

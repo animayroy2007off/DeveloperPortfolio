@@ -1,61 +1,48 @@
-# Personalised Semester-Wise Engineering Roadmap
+# Personalised Semester-Wise Learning Roadmap
 
 **Student Name:** Animay Roy  
-**Roll Number:** 2026CSF042  
-**Department:** Computer Science & Engineering  
-**Academic Degree:** Bachelor of Technology (B.Tech) — Batch of 2024–2028  
-**Specialisation Track:** Cloud Infrastructure, DevOps & Distributed Systems
+**University:** K.R. Mangalam University  
+**Program:** B.Tech Computer Science & Engineering (1st Year, Semester 1)  
+**GitHub:** [github.com/animayroy2007off](https://github.com/animayroy2007off)  
+**LinkedIn:** [linkedin.com/in/animay-roy-5b4034407](https://www.linkedin.com/in/animay-roy-5b4034407)
 
 ---
 
-## 1. Semester 1 (Current) — Foundational Systems & Tooling
+## 1. Semester 1 (Current) — Foundational Systems, Linux & Developer Workflows
 
-### Focus Area: Operating Systems, Command-Line Mastery & Developer Workflows
-During the first semester, the priority has been mastering the essential command-line tools, core computer system fundamentals, and software collaboration workflows that underpin all modern software engineering.
+### Skills Learned & Tools Used
+* **Linux Commands & System Inspection:** Used `lscpu`, `free -h`, `lsblk`, `uname -a`, `ls -la`, `ps aux`, and `df -h` to inspect hardware specifications, memory, disk usage, and running processes, along with binary-decimal number conversions.
+* **Bash Shell Scripting & Automation:** Wrote executable Bash scripts (`sysinfo.sh` and `backup.sh`) using `date`, `awk`, `ps`, `sort`, `head`, and `tar` with argument checks, error handling, and automated logging.
+* **Git, GitHub & Markdown:** Managed version control with Conventional Commits (`feat:`, `docs:`, `chore:`), structured repositories with `.gitignore`, and authored clean Markdown documentation.
+* **REST APIs & Data Extraction:** Queried GitHub and JSONPlaceholder REST APIs using `curl`, filtered JSON responses with `jq`, and automated API fetching using Python (`requests`).
+* **Web Basics:** Built and deployed a personal portfolio page (`index.html`) using HTML/CSS and GitHub Pages.
 
-* **Core Skills Acquired:**
-  * **Linux Administration & Terminal Mastery:** Navigating Unix file hierarchy, permissions (`chmod`, `chown`), process inspection (`ps aux`, `top`), and resource monitoring (`free -h`, `df -h`, `lscpu`).
-  * **Shell Scripting & Task Automation:** Writing POSIX-compliant Bash scripts with defensive programming (argument validation, error status traps, timestamped logs, tar archiving).
-  * **Version Control & GitHub Workflows:** Local Git initialization, multi-stage branching, Conventional Commits standard (`feat:`, `docs:`, `chore:`), remote synchronization, and GitHub Pages static hosting.
-  * **Data Protocols & REST APIs:** Interacting with HTTP endpoints using `curl`, stream-filtering JSON structures with `jq`, and handling web requests in Python.
-* **Key Capstone Milestone:**
-  * **Developer Ecosystem Portfolio (`DeveloperPortfolio`):** Successfully architected, documented, and published a multi-tier developer portfolio combining hardware documentation, automated backup scripts, API pipelines, and a live web portfolio.
-
----
-
-## 2. Semester 2 — Core Foundations: Algorithms, Databases & Web Architecture
-
-### Focus Area: Data Structures, Relational Storage & Backend Services
-The second semester will transition from local shell systems to scalable data modeling, algorithmic efficiency, and relational data architecture.
-
-* **Academic & Self-Directed Curriculum:**
-  * **Data Structures & Algorithms (DSA):** Implementation of fundamental structures (Dynamic Arrays, Linked Lists, Stacks, Queues, Binary Search Trees, Heaps, and Graphs) in C/C++ and Python. Focus on asymptotic time and space complexity ($O(n \log n)$, Big-O notation).
-  * **Relational Database Systems (RDBMS):** Schema normalization (1NF to 3NF), ACID compliance, relational integrity, complex SQL queries (multi-table JOINs, indexing, aggregation, subqueries) utilizing PostgreSQL.
-  * **Modern Web Fundamentals:** Deep dive into HTTP/2, DOM manipulation, asynchronous JavaScript (`fetch`, Promises, `async/await`), and RESTful API backend design using Python FastAPI.
-* **Projected Milestone Project:**
-  * Build a full-stack, containerized Task & Inventory Management API with PostgreSQL, FastAPI, and JWT-based session security.
+### Milestone Achieved
+* **DeveloperPortfolio Capstone:** Completed and published the full [`DeveloperPortfolio`](https://github.com/animayroy2007off/DeveloperPortfolio) repository integrating Linux documentation, Bash automation scripts, API interaction, and a live GitHub Pages portfolio.
 
 ---
 
-## 3. Semester 3 Onwards — Specialisation Track: Cloud Infrastructure, DevOps & Systems
+## 2. Semester 2 — Core Computer Science Foundations
 
-### Chosen Specialisation Track: Cloud Architecture, Containerization & DevOps Engineering
-Beginning in the second year, coursework and independent engineering projects will concentrate heavily on cloud systems, container orchestration, and continuous deployment automation.
-
-| Semester | Core Focus & Modules | Milestone Project |
-| :--- | :--- | :--- |
-| **Semester 3** | **Operating System Kernels & Networking:** Inter-process communication (IPC), memory management, TCP/IP stack, socket programming, Docker containerization. | Multi-tier microservices containerized with Docker and orchestrated with Docker Compose. |
-| **Semester 4** | **Cloud Native Systems & CI/CD Pipelines:** Infrastructure as Code (IaC with Terraform), GitHub Actions automation pipelines, AWS core services (EC2, S3, RDS, VPC). | Fully automated CI/CD pipeline deploying an API to AWS ECS with zero-downtime rolling updates. |
-| **Semester 5** | **Distributed Systems & Kubernetes:** Kubernetes orchestration (Pods, Deployments, Services, Ingress), Helm package manager, service mesh, and message brokers (Kafka/RabbitMQ). | Resilient distributed event-driven order processing pipeline running on a multi-node Kubernetes cluster. |
-| **Semester 6** | **Observability & Site Reliability Engineering (SRE):** Prometheus metrics collection, Grafana dashboards, centralized logging (ELK / Loki), fault-tolerant load balancing. | Production-grade observability dashboard monitoring cluster latency, SLOs, and auto-scaling events. |
-| **Semesters 7–8** | **Capstone Engineering & Industry Internship:** Production-grade scalable cloud architecture, advanced security auditing, and industry placement. | Enterprise-grade cloud-native SaaS platform with automated disaster recovery and multi-region failover. |
+### Planned Learning Modules
+* **Data Structures:** Arrays, linked lists, stacks, queues, trees, and core searching/sorting algorithms to build strong problem-solving fundamentals.
+* **Databases:** Relational database concepts, schema design, and writing structured queries (SQL) for persistent data storage.
+* **Web Basics:** Deepening HTML, CSS, and foundational web architecture to connect static pages with backend data and APIs.
 
 ---
 
-## 4. Professional Industry Certification Target
+## 3. Semester 3 Onwards — Specialisation Track
 
-* **Target Certification:** **Linux Foundation Certified System Administrator (LFCS)**  
-  *(Alternative / Co-Target: AWS Certified Cloud Practitioner / GitHub Foundations)*
-* **Target Completion Date:** **Before the end of Semester 2 (June 2025 / Summer 2025)**
-* **Strategic Justification:**
-  Attaining the LFCS certification validates real-world command-line proficiency, user management, storage administration, system maintenance, and operational debugging in enterprise Linux environments. This provides an industry-recognized credential complementing university academics, setting a distinguished baseline for DevOps and Cloud Engineering internships.
+### Chosen Track: **DevOps & Cloud Systems** (or Full-Stack Engineering)
+Building directly on Semester 1 Linux, Bash, Git, and API skills:
+* **Semester 3–4:** Operating system concepts, computer networks, and deeper Python & backend scripting for system automation.
+* **Semester 5–6:** Production deployment workflows, server administration, and scalable web/API services.
+* **Semester 7–8:** Capstone systems engineering project and industry internship.
+
+---
+
+## 4. Target Certification (Before End of Semester 2)
+
+* **Certification:** **GitHub Foundations** (or **Linux Foundation Certified System Administrator — LFCS**)
+* **Target Timeline:** Before the completion of **Semester 2**
+* **Goal:** Validate practical proficiency in Git version control, GitHub collaboration, Linux command-line workflows, and automated repository management.
