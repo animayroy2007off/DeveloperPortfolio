@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""
-Script: fetch_api.py
-Author: Animay Roy
-Program: 1st Year, Semester 1 (K.R. Mangalam University)
-Description: Fetches GitHub user profile and JSONPlaceholder posts using requests,
-             saves JSON responses, and prints extracted summary fields.
-"""
+"""Fetch GitHub user profile and JSONPlaceholder posts and save locally."""
 
 import json
 import os
@@ -19,7 +13,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 def main():
-    # 1. Fetch GitHub Profile (Task B1 & B2)
     gh_resp = requests.get(GITHUB_API_URL, timeout=10)
     print(f"GitHub API Status: {gh_resp.status_code}")
 
@@ -37,7 +30,6 @@ def main():
         print("Extracted GitHub Fields:")
         print(json.dumps(filtered, indent=2))
 
-    # 2. Fetch JSONPlaceholder Posts (Task B3)
     posts_resp = requests.get(POSTS_API_URL, timeout=10)
     print(f"\nJSONPlaceholder API Status: {posts_resp.status_code}")
 

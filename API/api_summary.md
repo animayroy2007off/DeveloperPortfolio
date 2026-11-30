@@ -2,7 +2,7 @@
 
 **Student Name:** Animay Roy  
 **University:** K.R. Mangalam University  
-**Program:** B.Tech Computer Science & Engineering (1st Year, Semester 1)  
+**Program:** B.Tech (CSE) with Specialization in AI & ML (1st Year, Semester 1)  
 **Deliverable:** Question 3 (CO3 — GitHub Repository & API Interaction)
 
 ---

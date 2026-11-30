@@ -33,7 +33,6 @@ DeveloperPortfolio/
 │   └── fetch_api.py
 ├── Portfolio/                  # Q4 — CO4 | Resume PDF & learning roadmap (25 Marks)
 │   ├── resume.pdf
-│   ├── resume.html
 │   └── learning_roadmap.md
 ├── Screenshots/                # Supporting screenshots for all sections
 │   ├── linux_terminal.png

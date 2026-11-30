@@ -1,8 +1,9 @@
 # Linux System Profile & Binary Number Representation
 
 **Student Name:** Animay Roy  
-**Program:** B.Tech Computer Science & Engineering (1st Year, Semester 1)  
-**Course:** Computer Systems Fundamentals (CSF)  
+**University:** K.R. Mangalam University, Gurugram  
+**Program:** B.Tech (CSE) with Specialization in AI & ML (1st Year, Semester 1)  
+**Course:** CSE103 — Computer Science Fundamentals & Career Pathways  
 **Deliverable:** Question 1 (CO1 — Linux Commands & System Documentation)
 
 ---
