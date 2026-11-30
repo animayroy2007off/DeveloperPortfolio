@@ -1,0 +1,26 @@
+==============================================================================
+ SYSTEM INFORMATION REPORT
+ Author     : Animay Roy
+ Roll Number: 2026CSF042
+ Generated  : Monday, 30 November 2026 12:15:30 IST
+==============================================================================
+
+--- [1] CPU SPECIFICATIONS ---
+CPU Model       : 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+Total CPU Cores : 16
+
+--- [2] MEMORY UTILIZATION ---
+Total Memory     : 15Gi
+Used Memory      : 2.8Gi
+Free Memory      : 10Gi
+Available Memory : 12Gi
+
+--- [3] TOP 3 PROCESSES BY CPU USAGE ---
+USER         PID  %CPU  %MEM  COMMAND
+animay      4182   2.4   1.8  /usr/lib/firefox/firefox
+animay      3920   1.2   0.9  /usr/bin/gnome-shell
+root        1042   0.5   0.4  /usr/lib/xorg/Xorg
+
+==============================================================================
+Report generated successfully.
+==============================================================================
