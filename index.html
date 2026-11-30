@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Animay Roy - B.Tech CSE Portfolio | K.R. Mangalam University">
+  <meta name="description" content="Animay Roy - B.Tech CSE (AI & ML) Developer Portfolio | K.R. Mangalam University">
   <title>Animay Roy | DeveloperPortfolio</title>
   <style>
     :root {
       --bg: #070b14;
-      --bg-elevated: #0e1525;
       --surface: rgba(17, 25, 43, 0.78);
       --surface-solid: #11192b;
       --border: rgba(148, 163, 184, 0.16);
@@ -233,7 +232,7 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 20px;
-      width: 240px;
+      width: 248px;
       text-align: center;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
     }
@@ -365,14 +364,26 @@
       gap: 18px;
     }
 
+    .skill-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .course-code {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
     .skill-card h3 {
       font-size: 1.02rem;
       font-weight: 700;
       color: #fff;
       margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
     .pill-wrap {
@@ -383,8 +394,8 @@
 
     .skill-pill {
       font-family: var(--mono);
-      font-size: 0.8rem;
-      padding: 5px 11px;
+      font-size: 0.78rem;
+      padding: 5px 10px;
       border-radius: 8px;
       background: rgba(30, 41, 59, 0.75);
       border: 1px solid rgba(148, 163, 184, 0.2);
@@ -596,15 +607,15 @@
     <div class="container">
       <div class="hero-layout">
         <div class="hero-content">
-          <div class="status-pill">1st Year, Semester 1 &bull; CSF Capstone Portfolio</div>
+          <div class="status-pill">1st Year, Semester 1 &bull; CSE103 Capstone</div>
           <h1>Animay Roy</h1>
           <p class="university-line">
-            B.Tech Computer Science &amp; Engineering &bull; <strong>K.R. Mangalam University</strong>
+            B.Tech (CSE) with Specialization in AI &amp; ML &bull; <strong>K.R. Mangalam University</strong>
           </p>
           <div class="hero-meta">
             <span class="meta-chip">Batch 2026&ndash;2030</span>
             <span class="meta-chip">Gurugram, Haryana, India</span>
-            <span class="meta-chip">Linux &bull; Bash &bull; Git &bull; Python</span>
+            <span class="meta-chip">Semester I &bull; AI &amp; ML Track</span>
           </div>
           <div class="hero-actions">
             <a href="https://github.com/animayroy2007off/DeveloperPortfolio" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
@@ -624,7 +635,7 @@
             <img src="https://avatars.githubusercontent.com/u/360654323?v=4" alt="Animay Roy GitHub Avatar">
           </div>
           <div class="profile-handle">@animayroy2007off</div>
-          <div class="profile-role">K.R. Mangalam University<br>B.Tech CSE Undergraduate</div>
+          <div class="profile-role">K.R. Mangalam University<br>B.Tech CSE (AI &amp; ML)</div>
         </div>
       </div>
     </div>
@@ -641,10 +652,10 @@
       <div class="about-grid">
         <div class="card about-text">
           <p>
-            I am <strong>Animay Roy</strong>, a first-year B.Tech Computer Science and Engineering student at <strong>K.R. Mangalam University</strong>. I am building a strong foundation in Linux system administration, Bash shell scripting, Git version control, and REST API interaction.
+            I am <strong>Animay Roy</strong>, a first-year B.Tech Computer Science and Engineering (AI &amp; ML) student at <strong>K.R. Mangalam University</strong>. During Semester 1, I have built practical foundations across Linux system workflows, Bash shell scripting, Python programming, mathematical data analysis, responsive web design, and digital logic.
           </p>
           <p>
-            Through my Semester 1 coursework and the <strong>DeveloperPortfolio</strong> capstone, I have practiced inspecting workstation hardware, automating backups with shell scripts, querying JSON APIs with <code>curl</code>, <code>jq</code>, and Python, and documenting engineering workflows cleanly with Markdown and GitHub Pages.
+            This <strong>DeveloperPortfolio</strong> capstone unites my core engineering work: workstation hardware profiling, automated shell backup scripts, REST API extraction with <code>curl</code>, <code>jq</code>, and Python, and clean developer documentation hosted via GitHub Pages.
           </p>
         </div>
 
@@ -659,69 +670,81 @@
             <div><span class="t-prompt">$</span> cat API/github_profile.json | jq</div>
             <div>{</div>
             <div>&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Animay Roy"</span>,</div>
-            <div>&nbsp;&nbsp;<span class="t-key">"university"</span>: <span class="t-val">"K.R. Mangalam Univ."</span>,</div>
+            <div>&nbsp;&nbsp;<span class="t-key">"program"</span>: <span class="t-val">"B.Tech CSE (AI &amp; ML)"</span>,</div>
             <div>&nbsp;&nbsp;<span class="t-key">"github"</span>: <span class="t-val">"animayroy2007off"</span>,</div>
-            <div>&nbsp;&nbsp;<span class="t-key">"focus"</span>: <span class="t-val">"Linux &amp; Python"</span></div>
+            <div>&nbsp;&nbsp;<span class="t-key">"semester"</span>: <span class="t-val">"Semester I"</span></div>
             <div>}</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
+    <!-- SKILLS (SEMESTER 1 SYLLABUS) -->
     <section id="skills">
       <div class="section-header">
-        <div class="section-eyebrow">02 / Technical Toolkit</div>
+        <div class="section-eyebrow">02 / Semester 1 Syllabus Skill Set</div>
         <h2>Skills &amp; Tools</h2>
       </div>
       <div class="skills-grid">
         <div class="card skill-card">
-          <h3>Linux &amp; System CLI</h3>
+          <div class="course-code">CSE103 &bull; CS Fundamentals</div>
+          <h3>Linux, Shell &amp; Developer Workflow</h3>
           <div class="pill-wrap">
             <span class="skill-pill">Linux</span>
-            <span class="skill-pill">lscpu</span>
-            <span class="skill-pill">free -h</span>
-            <span class="skill-pill">lsblk</span>
-            <span class="skill-pill">uname -a</span>
-            <span class="skill-pill">ps aux</span>
-            <span class="skill-pill">df -h</span>
-          </div>
-        </div>
-
-        <div class="card skill-card">
-          <h3>Shell Scripting</h3>
-          <div class="pill-wrap">
-            <span class="skill-pill">Bash</span>
-            <span class="skill-pill">awk</span>
-            <span class="skill-pill">sort</span>
-            <span class="skill-pill">head</span>
-            <span class="skill-pill">tar</span>
-            <span class="skill-pill">chmod +x</span>
-            <span class="skill-pill">date</span>
-          </div>
-        </div>
-
-        <div class="card skill-card">
-          <h3>Git &amp; Documentation</h3>
-          <div class="pill-wrap">
+            <span class="skill-pill">Bash Scripting</span>
+            <span class="skill-pill">grep / sort / awk</span>
             <span class="skill-pill">Git</span>
-            <span class="skill-pill">GitHub</span>
-            <span class="skill-pill">GitHub Pages</span>
-            <span class="skill-pill">Conventional Commits</span>
+            <span class="skill-pill">GitHub &amp; Pages</span>
             <span class="skill-pill">Markdown</span>
-            <span class="skill-pill">HTML / CSS</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">curl &amp; jq</span>
           </div>
         </div>
 
         <div class="card skill-card">
-          <h3>APIs &amp; Python</h3>
+          <div class="course-code">CSE101 &amp; MAT001 &bull; Computing &amp; Math</div>
+          <h3>Python &amp; Data Computing</h3>
           <div class="pill-wrap">
-            <span class="skill-pill">REST APIs</span>
-            <span class="skill-pill">curl</span>
-            <span class="skill-pill">jq</span>
-            <span class="skill-pill">JSON</span>
             <span class="skill-pill">Python</span>
-            <span class="skill-pill">requests</span>
+            <span class="skill-pill">OOP &amp; File I/O</span>
+            <span class="skill-pill">CSV &amp; JSON</span>
+            <span class="skill-pill">NumPy</span>
+            <span class="skill-pill">Pandas</span>
+            <span class="skill-pill">SciPy</span>
+            <span class="skill-pill">Matplotlib</span>
+            <span class="skill-pill">Seaborn</span>
+            <span class="skill-pill">Jupyter Notebook</span>
+            <span class="skill-pill">venv</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <div class="course-code">CSE102 &bull; Web Development I</div>
+          <h3>Front-End Web Basics</h3>
+          <div class="pill-wrap">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">Flexbox &amp; Grid</span>
+            <span class="skill-pill">Media Queries</span>
+            <span class="skill-pill">JavaScript Basics</span>
+            <span class="skill-pill">VS Code</span>
+            <span class="skill-pill">Live Server</span>
+            <span class="skill-pill">Browser DevTools</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <div class="course-code">ECE001 &amp; SEET002 &bull; Hardware &amp; Maker Lab</div>
+          <h3>Digital Logic, Embedded &amp; CAD</h3>
+          <div class="pill-wrap">
+            <span class="skill-pill">Number Systems</span>
+            <span class="skill-pill">Boolean &amp; K-Maps</span>
+            <span class="skill-pill">Logisim</span>
+            <span class="skill-pill">Tinkercad</span>
+            <span class="skill-pill">Arduino Uno</span>
+            <span class="skill-pill">ESP32 &amp; C/C++</span>
+            <span class="skill-pill">AutoCAD / Fusion 360</span>
+            <span class="skill-pill">FDM 3D Printing (Cura)</span>
           </div>
         </div>
       </div>
@@ -738,13 +761,13 @@
         <div class="project-top">
           <div>
             <div class="project-title">DeveloperPortfolio</div>
-            <div class="project-sub">Beginner Developer Ecosystem Portfolio &bull; 100 Marks Capstone</div>
+            <div class="project-sub">Beginner Developer Ecosystem Portfolio &bull; CSE103 Capstone (100 Marks)</div>
           </div>
           <span class="badge-co">CO1 &ndash; CO4 Complete</span>
         </div>
 
         <p class="project-desc">
-          A public GitHub repository uniting all four Semester 1 lab outcomes into a structured, documented developer portfolio with Conventional Commits, automated Bash scripts, REST API scripts, a one-page PDF resume, and a GitHub Pages website.
+          A public GitHub repository uniting all four Semester 1 lab outcomes into a structured, documented developer portfolio with Conventional Commits, automated Bash scripts, REST API interaction, a one-page PDF resume, and a GitHub Pages website.
         </p>
 
         <div class="modules-grid">
@@ -805,7 +828,7 @@
           <div>
             <div class="contact-label">LinkedIn</div>
             <h3>Animay Roy</h3>
-            <p>Academic profile at K.R. Mangalam University and featured DeveloperPortfolio project.</p>
+            <p>B.Tech CSE (AI &amp; ML) student at K.R. Mangalam University and DeveloperPortfolio project showcase.</p>
           </div>
           <div class="contact-cta">linkedin.com/in/animay-roy-5b4034407 &rarr;</div>
         </a>
@@ -816,7 +839,7 @@
 
   <footer>
     <div class="container">
-      Animay Roy &bull; B.Tech CSE (Batch 2026&ndash;2030) &bull; K.R. Mangalam University &bull; Hosted on GitHub Pages
+      Animay Roy &bull; B.Tech (CSE) AI &amp; ML (Batch 2026&ndash;2030) &bull; K.R. Mangalam University &bull; Hosted on GitHub Pages
     </div>
   </footer>
 

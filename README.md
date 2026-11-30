@@ -2,7 +2,7 @@
 
 * **Student Name:** Animay Roy
 * **University:** K.R. Mangalam University, Gurugram
-* **Program:** B.Tech Computer Science & Engineering (1st Year, Semester 1)
+* **Program:** B.Tech (CSE) with Specialization in AI & ML (1st Year, Semester 1)
 * **GitHub Profile:** [https://github.com/animayroy2007off](https://github.com/animayroy2007off)
 * **LinkedIn Profile:** [https://www.linkedin.com/in/animay-roy-5b4034407](https://www.linkedin.com/in/animay-roy-5b4034407)
 * **Live GitHub Pages Website:** [https://animayroy2007off.github.io/DeveloperPortfolio/](https://animayroy2007off.github.io/DeveloperPortfolio/)
