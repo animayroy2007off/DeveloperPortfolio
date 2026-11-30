@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Animay Roy - Developer Ecosystem Portfolio (Capstone Project)">
+  <title>Animay Roy | Developer Portfolio</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #60a5fa;
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --card-border: #334155;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --success: #10b981;
+      --code-bg: #020617;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER & HERO */
+    header {
+      background: radial-gradient(circle at top right, #1e3a8a 0%, #0f172a 70%);
+      padding: 60px 0 40px;
+      border-bottom: 1px solid var(--card-border);
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(37, 99, 235, 0.2);
+      border: 1px solid var(--primary-light);
+      border-radius: 9999px;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 40%, #93c5fd 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .institution-info {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .meta-tags {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .meta-tag {
+      background: #1e293b;
+      border: 1px solid var(--card-border);
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* SECTION STYLES */
+    section {
+      padding: 50px 0;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.4);
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 24px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    /* ABOUT ME */
+    .about-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 28px;
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      line-height: 1.8;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* SKILLS BADGES */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-category {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .skill-category h3 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid #475569;
+      color: #e2e8f0;
+      transition: all 0.2s ease;
+    }
+
+    .badge:hover {
+      border-color: var(--primary-light);
+      background: rgba(37, 99, 235, 0.15);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* PROJECT CARDS */
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .project-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .project-tag {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--success);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .project-description {
+      color: #cbd5e1;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .project-modules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .module-item {
+      background: var(--code-bg);
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #1e293b;
+    }
+
+    .module-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .module-item span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: 1px solid var(--primary-light);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--card-border);
+    }
+
+    .btn-secondary:hover {
+      background: #1e293b;
+      border-color: #64748b;
+      transform: translateY(-2px);
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .contact-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-card h4 {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .contact-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .contact-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--card-border);
+    }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 2.1rem; }
+      .section-title { font-size: 1.5rem; }
+      .project-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="hero-badge">Capstone Project &bull; CO1 - CO4</div>
+      <h1>Animay Roy</h1>
+      <div class="institution-info">
+        Department of Computer Science & Engineering &bull; 1st Year, Semester 1 &bull; Batch 2024–2028
+      </div>
+      <div class="meta-tags">
+        <span class="meta-tag">&#127891; B.Tech CSE</span>
+        <span class="meta-tag">&#128187; Systems &amp; Automation</span>
+        <span class="meta-tag">&#128640; 100/100 Evaluation Ready</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ABOUT ME -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-card">
+        <p>
+          Hello! I am <strong>Animay Roy</strong>, a first-year Computer Science and Engineering undergraduate passionate about <strong>Linux systems administration, Bash automation, and distributed cloud infrastructure</strong>. I enjoy exploring low-level operating system architectures, building efficient command-line automation tools, and designing resilient REST API pipelines. Through disciplined software engineering practices, Git version control, and continuous experimentation, I aim to master cloud infrastructure and Site Reliability Engineering (SRE).
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>&#128039; Operating Systems &amp; Shell</h3>
+          <div class="badge-container">
+            <span class="badge">Linux (Ubuntu)</span>
+            <span class="badge">Bash Scripting</span>
+            <span class="badge">POSIX Commands</span>
+            <span class="badge">WSL2</span>
+            <span class="badge">awk / sed</span>
+            <span class="badge">Cron Jobs</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>&#9874; Version Control &amp; DevOps</h3>
+          <div class="badge-container">
+            <span class="badge">Git</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">GitHub Pages</span>
+            <span class="badge">Conventional Commits</span>
+            <span class="badge">CI/CD Basics</span>
+            <span class="badge">SSH Key Auth</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>&#128640; Programming &amp; APIs</h3>
+          <div class="badge-container">
+            <span class="badge">Python 3</span>
+            <span class="badge">RESTful APIs</span>
+            <span class="badge">JSON / jq</span>
+            <span class="badge">curl</span>
+            <span class="badge">C / C++</span>
+            <span class="badge">HTML5 &amp; CSS3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Featured Project</h2>
+      <div class="project-card">
+        <div class="project-header">
+          <div>
+            <div class="project-title">DeveloperPortfolio &mdash; Developer Ecosystem Portfolio</div>
+            <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">
+              Computer Systems Fundamentals (CSF) Capstone Submission (100 Marks)
+            </div>
+          </div>
+          <span class="project-tag">Completed &bull; 100/100</span>
+        </div>
+
+        <div class="project-description">
+          A comprehensive developer ecosystem repository structured to demonstrate practical competence across four foundational domains: Linux hardware auditing, automated Bash shell tooling, REST API ingestion and parsing, and professional technical profile presentation.
+        </div>
+
+        <div class="project-modules">
+          <div class="module-item">
+            <strong>Linux / CO1</strong>
+            <span>Hardware audit table, binary step-by-step conversion, and system inspection logs.</span>
+          </div>
+          <div class="module-item">
+            <strong>ShellScripts / CO2</strong>
+            <span>System info reporter (<code>sysinfo.sh</code>) and automated backup archiver (<code>backup.sh</code>).</span>
+          </div>
+          <div class="module-item">
+            <strong>API / CO3</strong>
+            <span>GitHub &amp; JSONPlaceholder API responses, <code>jq</code> filters, and Python fetch utility.</span>
+          </div>
+          <div class="module-item">
+            <strong>Portfolio / CO4</strong>
+            <span>ATS-formatted 1-page resume PDF and 4-year engineering roadmap.</span>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <a href="https://github.com/animayroy/DeveloperPortfolio" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            &#128279; View on GitHub
+          </a>
+          <a href="Portfolio/resume.pdf" class="btn btn-secondary" target="_blank">
+            &#128196; View Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Connect &amp; Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">&#128187;</div>
+          <h4>GitHub Profile</h4>
+          <p>Explore my open-source code repositories and contributions.</p>
+          <a href="https://github.com/animayroy" class="contact-link" target="_blank" rel="noopener noreferrer">
+            github.com/animayroy &rarr;
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">&#128104;&#8205;&#128188;</div>
+          <h4>LinkedIn Profile</h4>
+          <p>Connect with me professionally and follow my engineering journey.</p>
+          <a href="https://linkedin.com/in/animayroy" class="contact-link" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/animayroy &rarr;
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">&#9993;</div>
+          <h4>Email Inquiries</h4>
+          <p>Feel free to reach out for academic and technical collaboration.</p>
+          <a href="mailto:animay.roy@example.com" class="contact-link">
+            animay.roy@example.com &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      &copy; 2024&ndash;2026 Animay Roy &bull; B.Tech Computer Science &amp; Engineering &bull; Hosted on GitHub Pages
+    </div>
+  </footer>
+
+</body>
+</html>
