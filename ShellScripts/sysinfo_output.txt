@@ -1,26 +1,16 @@
-==============================================================================
- SYSTEM INFORMATION REPORT
- Author     : Animay Roy
- Roll Number: 2026CSF042
- Generated  : Monday, 30 November 2026 12:15:30 IST
-==============================================================================
+==================================================
+ System Information Report
+ Student: Animay Roy | Roll No: 2601730288
+ Date   : Wed Dec  2 03:58:29 UTC 2026
+==================================================
+CPU Model     : AMD Ryzen 7 7435HS
+Physical Cores: 8
+Logical CPUs  : 16
+Memory        : Total: 11Gi | Used: 580Mi
 
---- [1] CPU SPECIFICATIONS ---
-CPU Model       : 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
-Total CPU Cores : 16
-
---- [2] MEMORY UTILIZATION ---
-Total Memory     : 15Gi
-Used Memory      : 2.8Gi
-Free Memory      : 10Gi
-Available Memory : 12Gi
-
---- [3] TOP 3 PROCESSES BY CPU USAGE ---
-USER         PID  %CPU  %MEM  COMMAND
-animay      4182   2.4   1.8  /usr/lib/firefox/firefox
-animay      3920   1.2   0.9  /usr/bin/gnome-shell
-root        1042   0.5   0.4  /usr/lib/xorg/Xorg
-
-==============================================================================
+Top 3 Processes by CPU Usage:
+root          86  0.2  0.1  34772 12152 ?        Ss   03:51   0:00 /usr/lib/systemd/systemd-udevd
+root           1  0.1  0.1  25000 15660 ?        Ss   03:51   0:00 /sbin/init
+root         168  0.0  0.2  44096 29708 ?        Ss   03:51   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+==================================================
 Report generated successfully.
-==============================================================================

@@ -1,44 +1,18 @@
 #!/bin/bash
-# Author: Animay Roy
-# Description: System Information Report Generator (CSE103)
+# Author: Animay Roy (Roll No: 2601730288)
+# Description: Prints a system information report.
 
-CURRENT_DATE=$(date "+%A, %d %B %Y %T %Z")
-echo "=============================================================================="
-echo " SYSTEM INFORMATION REPORT"
-echo " Author     : Animay Roy"
-echo " Roll Number: 2026CSF042"
-echo " Generated  : $CURRENT_DATE"
-echo "=============================================================================="
-echo ""
-
-echo "--- [1] CPU SPECIFICATIONS ---"
-if command -v lscpu >/dev/null 2>&1; then
-    CPU_MODEL=$(lscpu | grep -E "Model name:" | sed -e 's/Model name:[[:space:]]*//')
-    CPU_CORES=$(lscpu | grep -E "^CPU\(s\):" | awk '{print $2}')
-else
-    CPU_MODEL=$(grep -m 1 "model name" /proc/cpuinfo | awk -F: '{print $2}' | sed 's/^[ \t]*//')
-    CPU_CORES=$(grep -c "^processor" /proc/cpuinfo)
-fi
-echo "CPU Model       : ${CPU_MODEL:-Unknown CPU}"
-echo "Total CPU Cores : ${CPU_CORES:-1}"
-echo ""
-
-echo "--- [2] MEMORY UTILIZATION ---"
-TOTAL_MEM=$(free -h | awk '/^Mem:/ {print $2}')
-USED_MEM=$(free -h | awk '/^Mem:/ {print $3}')
-FREE_MEM=$(free -h | awk '/^Mem:/ {print $4}')
-AVAIL_MEM=$(free -h | awk '/^Mem:/ {print $7}')
-echo "Total Memory     : $TOTAL_MEM"
-echo "Used Memory      : $USED_MEM"
-echo "Free Memory      : $FREE_MEM"
-echo "Available Memory : $AVAIL_MEM"
-echo ""
-
-echo "--- [3] TOP 3 PROCESSES BY CPU USAGE ---"
-echo "USER         PID  %CPU  %MEM  COMMAND"
-ps aux | tail -n +2 | sort -k3 -r -n | head -n 3 | awk '{printf "%-10s %6s %5s %5s  %s\n", $1, $2, $3, $4, $11}'
-echo ""
-
-echo "=============================================================================="
+echo "=================================================="
+echo " System Information Report"
+echo " Student: Animay Roy | Roll No: 2601730288"
+echo " Date   : $(date)"
+echo "=================================================="
+echo "CPU Model     : $(lscpu | awk -F: '/Model name/ {gsub(/^[ \t]+/,"",$2); print $2}')"
+echo "Physical Cores: $(lscpu | awk -F: '/^Core\(s\) per socket/ {c=$2} /^Socket\(s\)/ {s=$2} END {print c*s}')"
+echo "Logical CPUs  : $(nproc)"
+echo "Memory        : $(free -h | awk '/^Mem:/ {print "Total: "$2" | Used: "$3}')"
+echo
+echo "Top 3 Processes by CPU Usage:"
+ps aux --sort=-%cpu | sed -n '2,4p'
+echo "=================================================="
 echo "Report generated successfully."
-echo "=============================================================================="
